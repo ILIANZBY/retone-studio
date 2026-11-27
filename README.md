@@ -21,6 +21,10 @@ https://github.com/user-attachments/assets/c7710dae-f6d3-4cec-99e7-804a65d686fd
 - **整曲改编**将完整音频交给模型重演，人声、旋律和伴奏都可能变化，原歌词也可能丢失。
 - **只改伴奏**先用 torchaudio 的 **Hybrid Demucs** 分离原唱，再将伴奏送给 ACE-Step 生成纯器乐编曲。最后匹配伴奏电平，把原唱按原时间位置混回，导出立体声 WAV。[人声分离模型](https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.HDEMUCS_HIGH_MUSDB_PLUS.html)
 
+![ACE-Step 1.5 模型架构。左侧为文本编码器、音频 VAE 和扩散 Transformer，右侧为 Cover 提取源音频特征的流程。](media/ace-step-1.5-architecture.png)
+
+ACE-Step 1.5 官方架构图。右上角的 `src latent (for cover)` 是从原曲提取的音乐特征。ReTone 使用 Turbo 版扩散 Transformer（DiT），结合这些特征和目标曲风描述生成新的编曲。[官方原图](https://github.com/ace-step/ACE-Step-1.5/blob/ca1e85fe9430179831e6bc6be790c332190a3866/assets/ACE-Step_framework.png) · [技术报告 · 图 2](https://arxiv.org/html/2602.00744v1#S3.F2)
+
 ## Quick start
 
 已在 Apple M3 Pro、36 GB 统一内存的 Mac 上验证。以下命令适用于 Apple 芯片的 macOS；使用 Python 3.12 和 uv 管理依赖。[安装 uv](https://docs.astral.sh/uv/getting-started/installation/)
