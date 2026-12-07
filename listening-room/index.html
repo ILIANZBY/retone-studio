@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4ef"><title>ReTone · 个人听感</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><span class="brand"><b>ReTone</b> / 个人听感实验室</span><small>DEMO 02　/　LISTENING ROOM</small></header>
+<div class="intro"><p class="eyebrow">偏好适配　/　PERSONAL EQ</p><h1>同一首歌，<em>三种听感。</em></h1><p>先播放，再切换听众。只改变音色，不改变歌手、旋律或编曲。</p></div>
+<div class="grid"><section class="panel people"><h2><i>01</i> 谁在听？</h2><p class="help">三位示例用户，各自保存了一套 EQ 偏好。</p><div id="people" role="group" aria-label="选择听众"></div><button id="bypass" aria-pressed="false">对比原声 <span>EQ BYPASS</span></button></section>
+<section class="panel insight"><h2><i>02</i> 听感变化</h2><p class="eyebrow" id="who"></p><h3 id="taste"></h3><p id="cue"></p><svg viewBox="0 0 480 126" aria-label="当前 EQ 频率响应" role="img"><g stroke="#41514e" stroke-dasharray="3 5"><path d="M12 21H468M12 63H468M12 105H468"/></g><path id="curve" fill="none" stroke="#b4f09e" stroke-width="3.5" stroke-linecap="round"/></svg><div class="axis"><span>30 Hz</span><span>频率响应</span><span>16 kHz</span></div><div id="values"></div></section></div>
+<section class="panel player"><div class="top"><h2><i>03</i> 换首歌验证</h2><small>换歌保留听众 · 片段循环</small></div><div class="controls"><select id="song" aria-label="选择试听曲目"><option value="edm">EDM Detection Mode · 电子</option><option value="vibe-ace">Vibe Ace · 爵士</option><option value="sugar-plum">糖梅仙子之舞 · 古典</option></select><button id="browse">＋ 本地歌曲</button><input type="file" id="file" accept="audio/*,.wav,.mp3,.m4a,.flac" hidden></div>
+<div class="transport"><button id="play" disabled>▶ 播放</button><input type="range" id="seek" min="0" max="20" step="0.05" value="0" aria-label="试听进度" disabled><output id="time">0:00 / 0:20</output></div><p role="status" id="status">准备试听片段…</p></section>
+<footer><span>ReTone　/　个人听感演示</span><a href="credits.html">样曲与许可 ↗</a></footer>
+</main><script type="module" src="room.js"></script></body></html>
