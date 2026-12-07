@@ -49,9 +49,9 @@ https://github.com/user-attachments/assets/c7710dae-f6d3-4cec-99e7-804a65d686fd
 
 ## Demo 02｜个人听感：同一首歌，三种偏好
 
-[![播放《糖梅仙子之舞》个人听感实录，20 秒，含立体声](media/sugar-plum-listening-cover.jpg)](media/sugar-plum-listening.mp4)
+https://github.com/user-attachments/assets/b33c8645-e0dd-4172-ae02-1a133520e9dd
 
-**[观看有声实录 · 20 秒 MP4](media/sugar-plum-listening.mp4)**　`00:00` 原声 → `00:05` 阿澈：低音更厚 → `00:10` 小岚：主奏更靠前 → `00:15` 言言：高音更亮。建议戴耳机，留意低声部的分量和高音的尾韵。录音：Kevin MacLeod，节选并经 EQ 处理；[来源与许可](listening-room/credits.html)。
+[下载有声实录（20 秒 MP4）](https://github.com/ILIANZBY/retone-studio/raw/refs/heads/main/media/sugar-plum-listening.mp4)　`00:00` 原声 → `00:05` 阿澈：低音更厚 → `00:10` 小岚：主奏更靠前 → `00:15` 言言：高音更亮。建议戴耳机，留意低声部的分量和高音的尾韵。录音：Kevin MacLeod，节选并经 EQ 处理；[来源与许可](listening-room/credits.html)。
 
 **试听方式：** 三位听众使用预设 EQ；切人不断播，换歌仍沿用当前听众的偏好。播放器做响度补偿，不改旋律和编曲，也不从听歌历史推断偏好。双击 `start-listening.command` 即可试听（Python 3 + 支持 Web Audio 的浏览器，无需模型）；`./start.sh` 仍启动曲风改编。
 
